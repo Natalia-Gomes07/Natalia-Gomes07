@@ -8,7 +8,7 @@ Atualmente, estou aprofundando meus conhecimentos em **automação de testes com
 
 ### 🧪 Projetos em destaque
 
-**[BugBank QA Automation](https://github.com/Natalia-Gomes07/qa_automation_lab)** — `v1.0.0`
+**[QA Automation lab](https://github.com/Natalia-Gomes07/qa_automation_lab)** — `v1.0.0`
 
 Laboratório de automação de testes E2E utilizando Cypress e JavaScript, com o BugBank como aplicação de estudo.
 
