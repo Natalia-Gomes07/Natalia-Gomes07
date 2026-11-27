@@ -4,19 +4,23 @@ Sou **Analista de Testes Júnior**, com experiência em testes manuais de aplica
 
 Minha experiência inclui análise de requisitos, elaboração de cenários e casos de teste, execução de testes funcionais, exploratórios e de regressão, além de documentação e acompanhamento de defeitos.
 
-Atualmente, estou aprofundando meus conhecimentos em **automação de testes com Cypress e JavaScript**, colocando o aprendizado em prática por meio de projetos.
+Atualmente, estou aprofundando meus conhecimentos em **automação de testes com Cypress e JavaScript**, aplicando o aprendizado em projetos práticos.
 
-### 🧪 Projeto em desenvolvimento
+### 🧪 Projetos em destaque
 
-**[QA Automation Lab](https://github.com/Natalia-Gomes07/qa_automation_lab)**
+**[BugBank QA Automation](https://github.com/Natalia-Gomes07/qa_automation_lab)** — `v1.0.0`
 
 Laboratório de automação de testes E2E utilizando Cypress e JavaScript, com o BugBank como aplicação de estudo.
 
+**[Cypress Learning Lab](https://github.com/Natalia-Gomes07/cypress-learning-lab)** — `v1.0.0`
+
+Projeto com 11 cenários automatizados de cadastro e login, utilizando Page Objects, Faker, relatórios Mochawesome e integração contínua com GitHub Actions e Cypress Cloud.
+
 ### 📚 Em aprendizado
 
-- Automação de testes com Cypress
-- JavaScript aplicado a testes
-- Git e GitHub
+- Automação de testes com Cypress e JavaScript
+- Organização de testes com Page Objects
+- Git, GitHub e CI/CD
 - Fundamentos e boas práticas de qualidade de software
 
 ### 🔗 Conexões
